@@ -6,6 +6,9 @@ MainWindow::MainWindow(QWidget *parent)
     , ui(new Ui::MainWindow)
 {
     ui->setupUi(this);
+    scene = new QGraphicsScene();
+    scene->setSceneRect(0,0,570,410);
+    ui->graphicsView->setScene(scene);
 }
 
 MainWindow::~MainWindow()
@@ -13,16 +16,25 @@ MainWindow::~MainWindow()
     delete ui;
 }
 
+void MainWindow::keyPressEvent(QKeyEvent *event)
+{
+    if(event->key()==Qt::Key_S)
+        miCuerpo->MoverAbajo();
+    else if(event->key()==Qt::Key_W)
+        miCuerpo->MoverArriba();
+    else if(event->key()==Qt::Key_D)
+        miCuerpo->MoverDerecha();
+    else if(event->key()==Qt::Key_A)
+        miCuerpo->MoverIzquierda();
+}
+
 
 void MainWindow::on_btnIngresar_clicked()
 {
-    QString nombre=ui->le_nombre->text();
 
-    if(nombre.isEmpty())
-    {
-        ui->lbl_Mensaje->setText("Por favor ingrese su nombre");
-    }
-    else
-        ui->lbl_Mensaje->setText("Hola "+nombre);
+    int x=ui->le_X->text().toInt();
+    int y=ui->le_Y->text().toInt();
+    miCuerpo= new Cuerpo(x,y,50,50);
+    scene->addItem(miCuerpo);
 }
 

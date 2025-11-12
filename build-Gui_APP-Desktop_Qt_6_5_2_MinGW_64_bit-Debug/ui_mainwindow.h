@@ -11,6 +11,7 @@
 
 #include <QtCore/QVariant>
 #include <QtWidgets/QApplication>
+#include <QtWidgets/QGraphicsView>
 #include <QtWidgets/QLabel>
 #include <QtWidgets/QLineEdit>
 #include <QtWidgets/QMainWindow>
@@ -25,11 +26,13 @@ class Ui_MainWindow
 {
 public:
     QWidget *centralwidget;
-    QLineEdit *le_nombre;
-    QLabel *lbl_nombre;
     QPushButton *btnIngresar;
     QLabel *lbl_bienvenido;
-    QLabel *lbl_Mensaje;
+    QGraphicsView *graphicsView;
+    QLineEdit *le_X;
+    QLabel *label;
+    QLineEdit *le_Y;
+    QLabel *label_2;
     QMenuBar *menubar;
     QStatusBar *statusbar;
 
@@ -40,27 +43,30 @@ public:
         MainWindow->resize(800, 600);
         centralwidget = new QWidget(MainWindow);
         centralwidget->setObjectName("centralwidget");
-        le_nombre = new QLineEdit(centralwidget);
-        le_nombre->setObjectName("le_nombre");
-        le_nombre->setGeometry(QRect(180, 190, 191, 41));
-        lbl_nombre = new QLabel(centralwidget);
-        lbl_nombre->setObjectName("lbl_nombre");
-        lbl_nombre->setGeometry(QRect(180, 150, 191, 41));
-        QFont font;
-        font.setPointSize(14);
-        lbl_nombre->setFont(font);
         btnIngresar = new QPushButton(centralwidget);
         btnIngresar->setObjectName("btnIngresar");
-        btnIngresar->setGeometry(QRect(380, 190, 151, 41));
+        btnIngresar->setGeometry(QRect(620, 200, 151, 41));
         lbl_bienvenido = new QLabel(centralwidget);
         lbl_bienvenido->setObjectName("lbl_bienvenido");
-        lbl_bienvenido->setGeometry(QRect(280, 30, 251, 51));
-        QFont font1;
-        font1.setPointSize(29);
-        lbl_bienvenido->setFont(font1);
-        lbl_Mensaje = new QLabel(centralwidget);
-        lbl_Mensaje->setObjectName("lbl_Mensaje");
-        lbl_Mensaje->setGeometry(QRect(310, 300, 181, 31));
+        lbl_bienvenido->setGeometry(QRect(260, 0, 251, 51));
+        QFont font;
+        font.setPointSize(29);
+        lbl_bienvenido->setFont(font);
+        graphicsView = new QGraphicsView(centralwidget);
+        graphicsView->setObjectName("graphicsView");
+        graphicsView->setGeometry(QRect(30, 60, 572, 412));
+        le_X = new QLineEdit(centralwidget);
+        le_X->setObjectName("le_X");
+        le_X->setGeometry(QRect(700, 110, 51, 22));
+        label = new QLabel(centralwidget);
+        label->setObjectName("label");
+        label->setGeometry(QRect(650, 110, 49, 16));
+        le_Y = new QLineEdit(centralwidget);
+        le_Y->setObjectName("le_Y");
+        le_Y->setGeometry(QRect(700, 150, 51, 22));
+        label_2 = new QLabel(centralwidget);
+        label_2->setObjectName("label_2");
+        label_2->setGeometry(QRect(650, 150, 49, 16));
         MainWindow->setCentralWidget(centralwidget);
         menubar = new QMenuBar(MainWindow);
         menubar->setObjectName("menubar");
@@ -78,10 +84,10 @@ public:
     void retranslateUi(QMainWindow *MainWindow)
     {
         MainWindow->setWindowTitle(QCoreApplication::translate("MainWindow", "Mi ventana", nullptr));
-        lbl_nombre->setText(QCoreApplication::translate("MainWindow", "Ingrese su nombre", nullptr));
         btnIngresar->setText(QCoreApplication::translate("MainWindow", "Ingresar", nullptr));
         lbl_bienvenido->setText(QCoreApplication::translate("MainWindow", "Bienvenido", nullptr));
-        lbl_Mensaje->setText(QCoreApplication::translate("MainWindow", ".", nullptr));
+        label->setText(QCoreApplication::translate("MainWindow", "Coord X", nullptr));
+        label_2->setText(QCoreApplication::translate("MainWindow", "Coord Y", nullptr));
     } // retranslateUi
 
 };

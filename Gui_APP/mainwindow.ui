@@ -14,39 +14,11 @@
    <string>Mi ventana</string>
   </property>
   <widget class="QWidget" name="centralwidget">
-   <widget class="QLineEdit" name="le_nombre">
-    <property name="geometry">
-     <rect>
-      <x>180</x>
-      <y>190</y>
-      <width>191</width>
-      <height>41</height>
-     </rect>
-    </property>
-   </widget>
-   <widget class="QLabel" name="lbl_nombre">
-    <property name="geometry">
-     <rect>
-      <x>180</x>
-      <y>150</y>
-      <width>191</width>
-      <height>41</height>
-     </rect>
-    </property>
-    <property name="font">
-     <font>
-      <pointsize>14</pointsize>
-     </font>
-    </property>
-    <property name="text">
-     <string>Ingrese su nombre</string>
-    </property>
-   </widget>
    <widget class="QPushButton" name="btnIngresar">
     <property name="geometry">
      <rect>
-      <x>380</x>
-      <y>190</y>
+      <x>620</x>
+      <y>200</y>
       <width>151</width>
       <height>41</height>
      </rect>
@@ -58,8 +30,8 @@
    <widget class="QLabel" name="lbl_bienvenido">
     <property name="geometry">
      <rect>
-      <x>280</x>
-      <y>30</y>
+      <x>260</x>
+      <y>0</y>
       <width>251</width>
       <height>51</height>
      </rect>
@@ -73,17 +45,60 @@
      <string>Bienvenido</string>
     </property>
    </widget>
-   <widget class="QLabel" name="lbl_Mensaje">
+   <widget class="QGraphicsView" name="graphicsView">
     <property name="geometry">
      <rect>
-      <x>310</x>
-      <y>300</y>
-      <width>181</width>
-      <height>31</height>
+      <x>30</x>
+      <y>60</y>
+      <width>572</width>
+      <height>412</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="le_X">
+    <property name="geometry">
+     <rect>
+      <x>700</x>
+      <y>110</y>
+      <width>51</width>
+      <height>22</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>650</x>
+      <y>110</y>
+      <width>49</width>
+      <height>16</height>
      </rect>
     </property>
     <property name="text">
-     <string>.</string>
+     <string>Coord X</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="le_Y">
+    <property name="geometry">
+     <rect>
+      <x>700</x>
+      <y>150</y>
+      <width>51</width>
+      <height>22</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_2">
+    <property name="geometry">
+     <rect>
+      <x>650</x>
+      <y>150</y>
+      <width>49</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Coord Y</string>
     </property>
    </widget>
   </widget>
